@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+.ivy2/
+spark-warehouse/
+derby.log
+*.log

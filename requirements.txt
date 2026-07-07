@@ -1,0 +1,22 @@
+# Kafka
+kafka-python==2.0.2
+
+# Spark Streaming
+pyspark==3.5.1
+
+# Database
+psycopg2-binary==2.9.9
+SQLAlchemy==2.0.30
+
+# AI Agent (Ollama)
+requests==2.32.3
+ollama==0.2.1
+
+# Dashboard
+streamlit==1.36.0
+pandas==2.2.2
+plotly==5.22.0
+
+# Utilities
+python-dotenv==1.0.1
+faker==25.8.0
